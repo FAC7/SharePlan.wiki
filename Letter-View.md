@@ -1,0 +1,1 @@
+<img src='https://files.gitter.im/Virginie-T/SharePlan/oK6n/20160517_151413.jpg'/>
