@@ -1,1 +1,1 @@
-<img src='http://urchin.earth.li/~twic/Cycling_from_London_to_Cambridge.html'/>
+<img src='https://files.gitter.im/Virginie-T/SharePlan/OZ7g/20160517_151038.jpg'/>
