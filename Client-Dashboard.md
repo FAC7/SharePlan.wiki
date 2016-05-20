@@ -1,5 +1,5 @@
 ## Wireframe
-<img src='https://files.gitter.im/Virginie-T/SharePlan/OZ7g/20160517_151038.jpg'/>
+<img src='http://s32.postimg.org/5lhv2wait/DSC_1117.jpg'/>
 
 ## Description
 
