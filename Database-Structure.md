@@ -1,3 +1,3 @@
 Structure
 
-![data structure](https://cloud.githubusercontent.com/assets/13705650/15503193/6104e9b0-21b0-11e6-9844-dede54d9f8da.png)
+![data structure](https://cloud.githubusercontent.com/assets/13705650/15507829/07580c34-21c5-11e6-9981-b75729e15f89.png)
