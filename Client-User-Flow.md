@@ -1,2 +1,2 @@
 # Client User Flow
-<img src='https://files.gitter.im/Virginie-T/SharePlan/EaEI/20160517_123217.jpg'/>
+<img src='http://s33.postimg.org/sef4iyysf/Screen_Shot_2016_06_03_at_1_54_15_PM.png'/>
