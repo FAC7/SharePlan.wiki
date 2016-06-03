@@ -3,22 +3,22 @@
 
 ## Description
 
-The purpose of this page is for the clinician to have an overview of all the letters he needs to write. It acts as a sort of to-do list. This page will initially display the clients with open issues (ideally they will be sorted by priority order). 
+The purpose of this page is for the clinician to have an overview of all the letters s/he needs to write. It acts as a to-do list for the clinician. Initially this page will only have buttons to 'Add Letters', 'Log Out' and a search bar. However, as the clinician adds letters from their patients, this page will display the patients added by the clinician. 
 
-Each client listed will be a collapsible component with a table of letters inside (detailed below). Here you can toggle the status of the letters and can see comments clients have made on the letters he is going to send. You can click on the topic of the letter to see the letter and any comments that the client has made.  
+Each client listed will be a collapsible component with a table of letters inside (detailed below). Before expanding the table, there will be an overview showing the Patient ID, and number of sent letters out of the total number of letters for that patient. 
+
+After expanding the table, the clinician can see a list of all the letters to complete, with the current status of the letters, and toggle the status of the letters as it changes.
 
 ## Components
 
-### Client Component 
-The client component will initially be collapsed and display the client name, priority and the number of issues. 
+### Client List Component 
+This component will initially be collapsed and display the client name and number of completed letters out of the total. 
 
-## Add patient Modal 
-A modal to add a client. 
+## Add Letter Modal 
+A modal to add a new letter where the clinician can input patient id, letter topics, and the recipient(s) of the letter.
 
-### table 
-Column names : Topic (clickable link to letter view component), Recipient, Stakeholders?, Status, Due. 
-#### Add letter modal 
-Upload file - fill in form of recipient - due date
-stakeholders. 
+### Letter Table 
+Column names : Topic, Recipient, Status, Date Created
 
 ## Search bar
+A search bar at the top of the page where the clinician can search for a specific patient id
