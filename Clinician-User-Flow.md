@@ -1,3 +1,3 @@
 # Clinician User Flow
 
-<img src='https://files.gitter.im/Virginie-T/SharePlan/5bRS/20160517_122339.jpg' />
+<img src='http://s33.postimg.org/98x4dp5lr/Screen_Shot_2016_06_03_at_1_53_59_PM.png' />
