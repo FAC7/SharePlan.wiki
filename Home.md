@@ -6,7 +6,7 @@ Please see the other pages for more information. This page is dedicated to the s
 
 In the hackathon, this project was intended to be for clinician task management and communication between the clinician and their patients. The prototype was started with this idea in mind. 
 
-## Shift to a task management system
+## Shift to a Tracker
 
 After a mid-project meeting, the prototype was shifted to focus more on the experience of the clinician. The patient experience still exists in the client dashboard to show progress on documents they are awaiting to be sent. However, a notification system to alert the patients via email or text was no longer used. 
 
